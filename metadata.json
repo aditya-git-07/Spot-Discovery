@@ -1,0 +1,6 @@
+{
+  "name": "Spot Discovery",
+  "description": "A student-first location discovery platform for finding hidden gems, viewpoints, cafes, and underrated experiences around SRM KTR and beyond.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
